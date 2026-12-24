@@ -1,6 +1,6 @@
 [workspace]
 resolver = "3"
-members = ["crates/zlib6"]
+members = ["crates/wiiload", "crates/zlib6"]
 
 [workspace.package]
 version = "0.1.0"

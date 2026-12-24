@@ -1,0 +1,16 @@
+[package]
+name = "wiiload"
+description = "Sends homebrew to a Wii over the network or a USB Gecko"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+zlib6 = { path = "../zlib6" }
+
+[target.'cfg(unix)'.dependencies]
+rustix = { version = "1", features = ["fs", "termios"] }
+
+[lints]
+workspace = true
