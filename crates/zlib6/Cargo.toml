@@ -1,0 +1,10 @@
+[package]
+name = "zlib6"
+description = "Writes the same zlib stream as zlib's compress2 at level 6"
+version.workspace = true
+edition.workspace = true
+license = "Zlib"
+repository.workspace = true
+
+[lints]
+workspace = true
