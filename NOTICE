@@ -1,0 +1,11 @@
+wiiload-oxide is a Rust version of wiiload.
+
+Upstream: https://github.com/devkitPro/wiiload
+Based on commit: c74abc7c2d318a39854ab90fdacb0097145fb541
+Copyright (C) 2008 dhewg
+GNU General Public License, version 2 or later (see LICENSE).
+
+The zlib stream encoder follows the deflate algorithm of zlib,
+Copyright (C) 1995-2023 Jean-loup Gailly and Mark Adler.
+
+This is an altered version and not the original software.
