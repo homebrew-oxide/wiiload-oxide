@@ -20,8 +20,8 @@ Sends homebrew to a Wii over the network or a USB Gecko, a Rust version of [wiil
 You need [rustup](https://rustup.rs/). It reads `rust-toolchain.toml` and installs the toolchain that the project names.
 
 ```sh
-# Build target/release/wiiload
-cargo build --release
+# wiiload, into ~/.cargo/bin
+cargo install --locked --git https://github.com/homebrew-oxide/wiiload-oxide wiiload
 ```
 
 ## Quick start
@@ -33,10 +33,10 @@ Open the Homebrew Channel on your Wii. It shows the address of the console. Put 
 export WIILOAD=tcp:192.168.0.30
 
 # Send a program and start it
-target/release/wiiload boot.dol
+wiiload boot.dol
 
 # Send a program with arguments
-target/release/wiiload boot.dol first second
+wiiload boot.dol first second
 ```
 
 Without arguments, the program receives its file name. With arguments, it receives only those.
